@@ -23,20 +23,10 @@ jobs:
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
-          submodules: recursive
 
       - name: Setup Pages
         id: pages
         uses: actions/configure-pages@v5
-
-      - name: Setup Hugo
-        uses: peaceiris/actions-hugo@v2
-        with:
-          hugo-version: 0.154.5
-          extended: true
-
-      - name: Build with Hugo
-        run: hugo --minify
 
       - name: Upload generated site
         uses: actions/upload-pages-artifact@v3

@@ -28,10 +28,18 @@ jobs:
         id: pages
         uses: actions/configure-pages@v5
 
+      - name: Setup Hugo
+        uses: peaceiris/actions-hugo@v2
+        with:
+          hugo-version: latest
+
+      - name: Build with Hugo
+        run: hugo --minify
+
       - name: Upload generated site
         uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: ./public
 
   deploy:
     environment:

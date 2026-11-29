@@ -1,6 +1,6 @@
 # hugo.toml
 baseURL = 'https://cozyhousecat.github.io/'
-publishDir = 'public'
+publishDir = '.'
 locale = 'en-gb'
 defaultContentLanguage = 'en'
 title = 'cozyHousecat'
